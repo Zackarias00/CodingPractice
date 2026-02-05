@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="new-problem.ps1" />
+  </Folder>
+  <Project Path="CodingPractice.Core/CodingPractice.Core.csproj" />
+  <Project Path="CodingPractice.Debug/CodingPractice.Debug.csproj" />
+  <Project Path="CodingPractice.Tests/CodingPractice.Tests.csproj" />
+</Solution>
